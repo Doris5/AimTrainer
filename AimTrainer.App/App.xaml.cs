@@ -1,4 +1,4 @@
-﻿using AimTrainer.App.Bootstrap;
+using AimTrainer.App.Bootstrap;
 using Serilog;
 using System.Windows;
 

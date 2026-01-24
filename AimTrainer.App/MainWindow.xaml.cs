@@ -1,4 +1,4 @@
-﻿using AimTrainer.App.ViewModels;
+using AimTrainer.App.ViewModels;
 using System.Windows;
 
 namespace AimTrainer.App
