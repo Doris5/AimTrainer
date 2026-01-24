@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\AimTrainer.Core\AimTrainer.Core.csproj" />
+  </ItemGroup>
+
 </Project>

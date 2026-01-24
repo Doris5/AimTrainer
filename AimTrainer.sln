@@ -7,8 +7,23 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AimTrainer.App", "AimTraine
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
 	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
 		.gitignore = .gitignore
+		Directory.Build.props = Directory.Build.props
+		README.md = README.md
 	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AimTrainer.Core", "AimTrainer.Core\AimTrainer.Core.csproj", "{E97ED73F-19BB-4782-B325-4390D2DABDF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AimTrainer.Rendering", "AimTrainer.Rendering\AimTrainer.Rendering.csproj", "{E686B94A-8F1A-49E0-B624-88223CA09ACA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AimTrainer.Input", "AimTrainer.Input\AimTrainer.Input.csproj", "{EA08E99F-9757-411B-AED0-F39BB9DA05A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AimTrainer.Persistence", "AimTrainer.Persistence\AimTrainer.Persistence.csproj", "{02949FAD-5924-4BEB-8154-EF3A3F577202}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AimTrainer.ApiClient", "AimTrainer.ApiClient\AimTrainer.ApiClient.csproj", "{191AD70A-BBE8-459F-A30A-BBF28E8E0E61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AimTrainer.Contracts", "AimTrainer.Contracts\AimTrainer.Contracts.csproj", "{1ABC134D-8979-4170-A855-28CEAA2C8E5C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -20,6 +35,30 @@ Global
 		{B1FFD385-B10F-42D8-96BF-A335025DB81F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B1FFD385-B10F-42D8-96BF-A335025DB81F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B1FFD385-B10F-42D8-96BF-A335025DB81F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E97ED73F-19BB-4782-B325-4390D2DABDF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E97ED73F-19BB-4782-B325-4390D2DABDF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E97ED73F-19BB-4782-B325-4390D2DABDF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E97ED73F-19BB-4782-B325-4390D2DABDF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E686B94A-8F1A-49E0-B624-88223CA09ACA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E686B94A-8F1A-49E0-B624-88223CA09ACA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E686B94A-8F1A-49E0-B624-88223CA09ACA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E686B94A-8F1A-49E0-B624-88223CA09ACA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA08E99F-9757-411B-AED0-F39BB9DA05A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA08E99F-9757-411B-AED0-F39BB9DA05A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA08E99F-9757-411B-AED0-F39BB9DA05A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA08E99F-9757-411B-AED0-F39BB9DA05A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{02949FAD-5924-4BEB-8154-EF3A3F577202}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02949FAD-5924-4BEB-8154-EF3A3F577202}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02949FAD-5924-4BEB-8154-EF3A3F577202}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02949FAD-5924-4BEB-8154-EF3A3F577202}.Release|Any CPU.Build.0 = Release|Any CPU
+		{191AD70A-BBE8-459F-A30A-BBF28E8E0E61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{191AD70A-BBE8-459F-A30A-BBF28E8E0E61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{191AD70A-BBE8-459F-A30A-BBF28E8E0E61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{191AD70A-BBE8-459F-A30A-BBF28E8E0E61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1ABC134D-8979-4170-A855-28CEAA2C8E5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1ABC134D-8979-4170-A855-28CEAA2C8E5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1ABC134D-8979-4170-A855-28CEAA2C8E5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1ABC134D-8979-4170-A855-28CEAA2C8E5C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

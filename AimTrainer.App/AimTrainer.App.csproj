@@ -16,6 +16,18 @@
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.2" />
     <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.2" />
+    <PackageReference Include="Serilog" Version="4.3.0" />
+    <PackageReference Include="Serilog.Extensions.Hosting" Version="10.0.0" />
+    <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AimTrainer.ApiClient\AimTrainer.ApiClient.csproj" />
+    <ProjectReference Include="..\AimTrainer.Contracts\AimTrainer.Contracts.csproj" />
+    <ProjectReference Include="..\AimTrainer.Core\AimTrainer.Core.csproj" />
+    <ProjectReference Include="..\AimTrainer.Input\AimTrainer.Input.csproj" />
+    <ProjectReference Include="..\AimTrainer.Persistence\AimTrainer.Persistence.csproj" />
+    <ProjectReference Include="..\AimTrainer.Rendering\AimTrainer.Rendering.csproj" />
   </ItemGroup>
 
 </Project>
