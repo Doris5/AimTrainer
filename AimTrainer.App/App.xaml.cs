@@ -1,6 +1,5 @@
 ﻿using AimTrainer.App.Bootstrap;
-using System.Configuration;
-using System.Data;
+using Serilog;
 using System.Windows;
 
 namespace AimTrainer.App;
@@ -14,6 +13,17 @@ public partial class App : Application
 
     protected override async void OnStartup(StartupEventArgs e)
     {
+        AppDomain.CurrentDomain.UnhandledException += (_, args) =>
+        {
+            Log.Fatal(args.ExceptionObject as Exception, "Unhandled exception (AppDomain)");
+        };
+
+        DispatcherUnhandledException += (_, args) =>
+        {
+            Log.Fatal(args.Exception, "Unhandled exception (Dispatcher)");
+            args.Handled = true;
+        };
+
         base.OnStartup(e);
 
         _bootstrapper = new AppBootstrapper();

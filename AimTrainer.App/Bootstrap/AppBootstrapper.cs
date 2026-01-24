@@ -1,6 +1,7 @@
 ﻿using AimTrainer.App.ViewModels;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using Serilog;
 
 namespace AimTrainer.App.Bootstrap
 {
@@ -11,8 +12,19 @@ namespace AimTrainer.App.Bootstrap
         public AppBootstrapper()
         {
             _host = Host.CreateDefaultBuilder()
-                .ConfigureServices(ConfigureServices)
-                .Build();
+                    .UseSerilog((context, services, loggerConfig) =>
+                    {
+                        loggerConfig
+                            .MinimumLevel.Information()
+                            .Enrich.FromLogContext()
+                            .WriteTo.File(
+                                path: "logs\\aimtrainer-.log",
+                                rollingInterval: RollingInterval.Day,
+                                retainedFileCountLimit: 14,
+                                shared: true);
+                    })
+                    .ConfigureServices(ConfigureServices)
+                    .Build();
         }
 
         private static void ConfigureServices(HostBuilderContext context, IServiceCollection services)
